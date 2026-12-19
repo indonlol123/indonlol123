@@ -41,7 +41,7 @@ me.say_hi()
 
 - **Skripsi** — Klasifikasi varietas biji kedelai Anjasmoro, Grobogan, Wilis, dan Kedelai Hitam memakai CNN MobileNetV2.
 - **Tools kecil yang berguna** — CLI berbahasa Indonesia untuk urusan data, administrasi, dan hitung-hitungan harian.
-- **Administrasi dan entri data** — Excel, Google Sheets, dan dokumen yang rapi untuk kerja kantoran.
+- **Administrasi dan entri data** — lagi belajar Excel, Google Sheets, dan dokumen yang rapi untuk kerja kantoran.
 - **Konten** — Editing video dan media sosial.
 
 ---
