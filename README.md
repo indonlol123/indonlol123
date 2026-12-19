@@ -1,3 +1,23 @@
+```
+╔══════════════════════════════════════════════════════════════════╗
+║  WARNING: This profile contains Python tools, soybean models,   ║
+║  and an unhealthy obsession with tidy spreadsheets.              ║
+╚══════════════════════════════════════════════════════════════════╝
+```
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Mahasiswa+Teknik+Informatika;Administrasi+%26+Entri+Data;Python+%26+Machine+Learning+Dasar" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ardan-putra-ramadhan/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:lolindonlol8@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://drive.google.com/drive/u/1/folders/1JuSMZkTe8cXymJ9oiNjyS6O2OxpbW39u"><img src="https://img.shields.io/badge/Sertifikat-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Sertifikat" /></a>
+  <a href="https://blogo.id/cv-online/4090038"><img src="https://img.shields.io/badge/CV_Online-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV Online" /></a>
+</p>
+
+---
+
 ## `whoami`
 
 ```python
