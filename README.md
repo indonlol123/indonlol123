@@ -95,8 +95,8 @@ Semua sertifikat saya tersimpan di folder Google Drive ini: [folder sertif](http
 
 - Career Essentials in Generative AI by Microsoft and LinkedIn
 - Delegating Tasks to GitHub Copilot, LinkedIn Learning
-- Belajar Dasar Cloud dan Gen AI di AWS, Dicoding, skor 100
-- Spec-Driven Development dengan Kiro, Dicoding, skor 100
+- Belajar Dasar Cloud dan Gen AI di AWS, Dicoding
+- Spec-Driven Development dengan Kiro, Dicoding
 
 ---
 
