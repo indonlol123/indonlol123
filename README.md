@@ -71,6 +71,8 @@ me.say_hi()
 
 ## Sertifikat
 
+Semua sertifikat saya tersimpan di folder Google Drive ini: [folder sertif](https://drive.google.com/drive/u/1/folders/1JuSMZkTe8cXymJ9oiNjyS6O2OxpbW39u)
+
 - Career Essentials in Generative AI by Microsoft and LinkedIn
 - Delegating Tasks to GitHub Copilot, LinkedIn Learning
 - Belajar Dasar Cloud dan Gen AI di AWS, Dicoding, skor 100
